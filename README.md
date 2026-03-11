@@ -1,13 +1,10 @@
 <h1 align="center">Hi 👋, I'm KIRAN BIJU</h1>
 <h3 align="center">A passionate software developer from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kiranbiju19&label=Profile%20views&color=0e75b6&style=flat" alt="kiranbiju19" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kiranbiju19" alt="kiranbiju19" /></a> </p>
 
 - 🌱 I’m currently learning **Linking libraries in C/C++**
 
-- 👨‍💻 All of my projects are available at [https://kiranbiju.netlify.app](https://kiranbiju.netlify.app)
+- 👨‍💻 All of my projects are available at [kiranbiju](https://kiranbiju.netlify.app)
 
 - 💬 Ask me about **networks**
 
